@@ -1,0 +1,1 @@
+# 24343008-Kumputasi-Pararrel-FIrnanda-Rizki-Pratama.-Mt
